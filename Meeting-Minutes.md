@@ -245,3 +245,12 @@ Always take out branch with feature name, pull request for code review
 * Should be same score for same code
 * Only can receive points once for a code
 
+# March 10 16:00
+## Items for Discussion
+* plan next meeting
+* roundtable 
+## Minutes
+* fixed many merge conflicts
+* need to merge harsh project into main
+* need final documentation
+* picked next meeting for saturday 10:30
