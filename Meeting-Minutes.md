@@ -254,3 +254,16 @@ Always take out branch with feature name, pull request for code review
 * need to merge harsh project into main
 * need final documentation
 * picked next meeting for saturday 10:30
+
+# March 12 11:00
+## Items for discussion
+* Integrate branches
+* Finish documentation
+* finish javadocs
+## Minutes
+* verified Integrated branch
+* Added licencing information
+* updated aesthetics
+* updated UML
+* Worked on QRClass
+* Worked on score activities
