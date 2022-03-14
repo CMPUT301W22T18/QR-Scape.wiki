@@ -1,1 +1,1 @@
-![QR-Scape UML](https://user-images.githubusercontent.com/60021423/158095810-2c3b1dc5-730a-44ad-a448-07f8fa9b8bba.svg)
+![QR-Scape UML (1)](https://user-images.githubusercontent.com/60021423/158096922-29fdab86-1370-470d-be0e-e8e8ba0bd462.svg)
