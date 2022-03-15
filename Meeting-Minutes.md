@@ -262,8 +262,21 @@ Always take out branch with feature name, pull request for code review
 * finish javadocs
 ## Minutes
 * verified Integrated branch
-* Added licencing information
+* Added licensing information
 * updated aesthetics
 * updated UML
 * Worked on QRClass
 * Worked on score activities
+
+## March 15
+## Items for discussion
+* assign new user stories
+* new practices
+* organize next meeting
+## Minutes
+* Weekly integrations
+* Designated reviewers for each pull request
+* Encourage smaller feature pushes
+* Uses tasks on issues
+* More frequent and smaller meetings
+* Meetings for individual tasks
