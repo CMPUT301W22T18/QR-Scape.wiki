@@ -268,7 +268,7 @@ Always take out branch with feature name, pull request for code review
 * Worked on QRClass
 * Worked on score activities
 
-## March 15
+# March 15
 ## Items for discussion
 * assign new user stories
 * new practices
@@ -280,3 +280,11 @@ Always take out branch with feature name, pull request for code review
 * Uses tasks on issues
 * More frequent and smaller meetings
 * Meetings for individual tasks
+
+# April 1
+## Items for discussion 
+* decide on color schemes
+* update progress on tasks
+* merge pull requests
+## Meeting minutes
+* 
