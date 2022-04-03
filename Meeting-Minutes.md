@@ -287,4 +287,17 @@ Always take out branch with feature name, pull request for code review
 * update progress on tasks
 * merge pull requests
 ## Meeting minutes
-* 
+* merged all pull requests
+* had conflict errors, had to revert change
+* picked new blue color scheme
+* distributed remaining tasks
+
+# April 2
+## Items for discussion
+* script presentation
+* demo to TA
+## Meeting minutes
+* decided script for presentation
+* delegate speaking roles
+* got advice from TA
+* delegated finishing touches
