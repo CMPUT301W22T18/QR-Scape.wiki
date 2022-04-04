@@ -301,3 +301,13 @@ Always take out branch with feature name, pull request for code review
 * delegate speaking roles
 * got advice from TA
 * delegated finishing touches
+
+# April 3
+## Items for discussion
+* record demo video
+* merge tests
+* delegate remaining tasks
+## Meeting minutes
+* record video
+* fixed two bugs
+* delegated UML, Storyboarding, generate javadocs
