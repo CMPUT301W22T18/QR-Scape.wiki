@@ -1,2 +1,1 @@
-Story Boarding
-![](https://github.com/CMPUT301W22T18/QR-Scape/blob/main/QR%20Scape%20-%20Project%20Part%202/Storyboard.png)
+[Final_Storyboard.pdf](https://github.com/CMPUT301W22T18/QR-Scape/files/8407129/Final_Storyboard.pdf)
