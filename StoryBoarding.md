@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W22T18/QR-Scape/blob/SearchView-GeoLocation/QR%20Scape%20-%20Project%20Part%202/Final_Storyboard.pdf)
+![](https://github.com/CMPUT301W22T18/QR-Scape/blob/bba4e5b458b0cbc1f67d5edae72399af6eda2d8f/QR%20Scape%20-%20Project%20Part%202/Final_Storyboard.png)
