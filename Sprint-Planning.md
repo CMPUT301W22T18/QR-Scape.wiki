@@ -5,10 +5,10 @@ print Planning - March 27th
   -        DEMO
         - Dallin: search functionality ( search allows to show the searched name in the list)
                 - ask TA about a free search lib.api for defined and specific search
-        - Kiren: Owner ( login looks great)
+        - Kiren: Owner ( login looks great), capabilities add as an owner
         - Harsh: Search QR codes with a 50m circle radius, login via scanning ( helps user to login another device)
-        - Ty:    Comments, add/delete profile
-        - Kash: CollectionList, expanded view      
+        - Ty:    Comments added on QR codes( with time stamp name etc), add/delete profile
+        - Kash: CollectionList QR codes owned,  expanded view      
 
         
         
