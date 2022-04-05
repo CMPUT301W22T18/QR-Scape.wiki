@@ -100,7 +100,7 @@ PART - 4
 	Kiren
 	Owner having more capabilities
 	Dallin
-	Working other U, searchI 
+	Working on other UI, searchI 
 	Kash
 	- Kash: QR collection list in progress( for now feeds from the codes owned by the user)
 	
