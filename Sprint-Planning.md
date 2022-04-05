@@ -3,10 +3,11 @@ print Planning - March 27th
 
 
   -        DEMO
-        - Dallin: search functionality ( search allows to show the searched name in the list)
-                - ask TA about a free search lib.api for defined and specific search
-        - Kiren: Owner ( login looks great), capabilities add as an owner
         - Harsh: Search QR codes with a 50m circle radius, login via scanning ( helps user to login another device)
+                 - scan users status code to see their game status
+        - Dallin: search functionality ( search allows to show the searched name and qr codes in the list)
+                  - Photo stored to the firestore
+        - Kiren: Owner ( login looks great), capabilities added as an owner
         - Ty:    Comments added on QR codes( with time stamp name etc), add/delete profile
         - Kash: CollectionList QR codes owned,  expanded view      
 
