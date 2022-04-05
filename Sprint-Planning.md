@@ -7,9 +7,12 @@ print Planning - March 27th
                  - scan users status code to see their game status
         - Dallin: search functionality ( search allows to show the searched name and qr codes in the list)
                   - Photo stored to the firestore
-        - Kiren: Owner ( login looks great), capabilities added as an owner
-        - Ty:    Comments added on QR codes( with time stamp name etc), add/delete profile
-        - Kash: CollectionList QR codes owned,  expanded view      
+        - Kiren: Owner ( login looks great), capabilities added as an owner 
+                 - UI updated, QR scape logo created
+        - Ty:    Comments added on QR codes( with time stamp name etc), add/delete profile, QR code
+                 - Delete Profile as an owner
+        - Kash: CollectionList QR codes owned,  expanded view updated with information
+                - UI changed, Photo, score, loc updated    
 
         
         
